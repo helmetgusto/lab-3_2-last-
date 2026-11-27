@@ -1,0 +1,57 @@
+# Локальное окружение и секреты
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+
+# Python и инструменты
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Локальная БД и служебные файлы SQLite (файлы на диске сохраняются)
+data/solsense.db
+data/solsense.db-*
+data/solsense.db.*
+*.db-journal
+*.db-wal
+*.db-shm
+
+# macOS и временные файлы
+.DS_Store
+.AppleDouble/
+~$*
+*.tmp
+*.temp
+*.swp
+*~
+/tmp/
+/work/
+
+# Личные заметки к защите
+*Шпаргалка*
+*шпаргалка*
+*Заметки_к_защите*
+*заметки_к_защите*
+*defense_notes*
+
+# Старые и дублирующие презентации; итоговая остаётся доступной
+/docs/SolSense_презентация.pptx
+/docs/SolSense_Презентация_Итоговая_копия*.pptx
+/docs/SolSense_Презентация_Итоговая copy*.pptx
+
+# Локальные инструкции ассистентов (не часть учебного проекта)
+/.agents/
+/.claude/
+
+# Личная подготовка к защите
+*Памятка*
+*памятка*
+*Подготовка_к_защите*
+*для_себя*
+Личная_памятка/

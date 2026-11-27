@@ -1,0 +1,35 @@
+{
+  "_comment": "Факты, которых нет в API. Вводятся вручную из официальных источников, у каждого есть дата и ссылка. Факт старше 90 дней помечается как устаревший.",
+  "SOL": {
+    "token_utility": {
+      "value": "SOL оплачивает комиссии за транзакции, используется для стейкинга (обеспечение безопасности PoS) и как базовый актив DeFi-экосистемы",
+      "score": 1,
+      "reason": "Есть два постоянных источника спроса (комиссии и стейкинг), но нет прямого распределения доходов держателям, поэтому +1, а не +2",
+      "source": "https://solana.com/docs/core/fees",
+      "date": "2026-11-23"
+    },
+    "consensus": {
+      "value": "Proof of Stake; консенсус Alpenglow (Votor) активирован в основной сети 21.10.2026, целевая финальность ~150 мс вместо 12,8 с",
+      "upgrade_live": true,
+      "source": "https://solana.com/upgrades/alpenglow",
+      "date": "2026-11-23"
+    },
+    "inflation_policy": {
+      "value": "Инфляция снижается на 15 % в год до 1,5 %. В августе 2026 принято предложение SGP-0002 об удвоении темпа снижения (30 % в год), ещё не активировано",
+      "disinflation_approved": true,
+      "source": "https://theblock.co/news/ecosystems/2026-08-31-solana-fees-hit-record-as-validators-double-pace-of-inflation-cuts-413135",
+      "date": "2026-11-23"
+    },
+    "fee_burn": {
+      "value": "50 % базовой комиссии сжигается, приоритетные комиссии получают валидаторы",
+      "source": "https://solana.com/docs/core/fees",
+      "date": "2026-11-23"
+    },
+    "max_supply": {
+      "value": null,
+      "note": "Максимального предложения нет",
+      "source": "https://solanacompass.com/tokenomics",
+      "date": "2026-11-23"
+    }
+  }
+}
